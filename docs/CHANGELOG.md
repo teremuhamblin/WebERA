@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.1.0] - 2026-12-30
+Documentation avancée : écosystème sécurité, techniques de défense, entraînement.
+
+
 ## [2.0.0] - 2026-12-30
 Conformité ANSSI/ISO 27001/OWASP ASVS.
 
