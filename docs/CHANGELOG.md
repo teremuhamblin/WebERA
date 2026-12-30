@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.7.0] - 2026-12-30
+Cadre juridique de la LIO et COMCYBER (contexte public).
+
+
 ## [2.6.0] - 2026-12-30
 Visa de sécurité ANSSI et outils des armées (contexte public).
 
