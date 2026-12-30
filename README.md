@@ -8,7 +8,7 @@
 
 ![WebERA](assets/banner.svg)
 
-[![Version](https://img.shields.io/badge/version-v1.5.0-111827?style=for-the-badge&logo=github)](docs/CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-v2.0.0-111827?style=for-the-badge&logo=github)](docs/CHANGELOG.md)
 [![CI](https://img.shields.io/github/actions/workflow/status/teremuhamblin/WebERA/ci.yml?style=for-the-badge&label=CI)](https://github.com/teremuhamblin/WebERA/actions)
 [![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)](LICENSE)
 
@@ -51,7 +51,24 @@ Références publiques : ANSSI (guides), Cybermalveillance.gouv.fr, NIST CSF, MI
 | v1.2.0 | Candidate | Checklists de contrôle |
 | v1.3.0 | Alpha | Modèles de réponse à incident |
 | v1.4.0 | Beta | Exercices et scénarios d’entraînement |
-| v1.5.0 | Finale | Suite complète stabilisée |
+| v2.0.0 | Finale | Suite complète stabilisée |
 
 ## 📚 Documentation
 - [Doctrine](docs/DOCTRINE.md) · [Durcissement](docs/DURCISSEMENT.md) · [Réponse à incident](docs/REPONSE-INCIDENT.md) · [Changelog](docs/CHANGELOG.md)
+
+---
+
+## 🔐 Version 2.0.0
+
+- main protégée : revue obligatoire, commits signés
+- Divulgation responsable, Dependabot, CodeQL, analyse de secrets
+- SBOM, builds signés Sigstore/cosign
+- [Modèle de menaces](docs/MODELE-MENACES.md) · [Conformité](docs/CONFORMITE.md) · [ADR](docs/adr/0001-doctrine-defensive.md)
+
+| Version | Contenu |
+| --- | --- |
+| v1.6.0 | Gouvernance |
+| v1.7.0 | Dependabot/CodeQL/secrets |
+| v1.8.0 | SBOM/signatures |
+| v1.9.0 | Menaces/ADR |
+| v2.0.0 | Conformité ANSSI/ISO/OWASP |

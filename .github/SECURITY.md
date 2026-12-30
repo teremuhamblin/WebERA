@@ -1,3 +1,3 @@
-# 🛡️ Sécurité
+# 🛡️ Divulgation responsable
 
-Projet défensif. Signale toute vulnérabilité via les issues.
+Signale via Security → Report a vulnerability. Accusé sous 72 h, correctif prioritaire, publication coordonnée.

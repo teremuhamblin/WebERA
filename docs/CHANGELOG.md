@@ -1,5 +1,21 @@
 # Changelog
 
+## [2.0.0] - 2026-12-30
+Conformité ANSSI/ISO 27001/OWASP ASVS.
+
+## [1.9.0]
+Modèle de menaces, ADR.
+
+## [1.8.0]
+SBOM, builds signés.
+
+## [1.7.0]
+Dependabot, CodeQL, secrets.
+
+## [1.6.0]
+Gouvernance, main protégée.
+
+
 ## [1.5.0] - 2026-12-30 — Finale
 Suite complète stabilisée.
 
