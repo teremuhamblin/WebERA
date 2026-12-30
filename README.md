@@ -1,0 +1,57 @@
+<div align="center">
+
+# 🛡️ WebERA
+
+## Cyberdéfense moderne — posture, détection, réponse
+
+**Projet de défense numérique inspiré de la rigueur des unités d’élite : discipline, doctrine, entraînement, résilience.**
+
+![WebERA](assets/banner.svg)
+
+[![Version](https://img.shields.io/badge/version-v1.5.0-111827?style=for-the-badge&logo=github)](docs/CHANGELOG.md)
+[![CI](https://img.shields.io/github/actions/workflow/status/teremuhamblin/WebERA/ci.yml?style=for-the-badge&label=CI)](https://github.com/teremuhamblin/WebERA/actions)
+[![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)](LICENSE)
+
+</div>
+
+> [!IMPORTANT]
+> WebERA est un projet **défensif et pédagogique** : protection des systèmes, détection, réponse à incident et sensibilisation. Aucun outil offensif, aucune technique d’intrusion.
+
+## 🧭 Sommaire
+- [🎯 Mission](#-mission)
+- [🗺️ Doctrine](#️-doctrine)
+- [📈 Feuille de route des versions](#-feuille-de-route-des-versions)
+- [📚 Documentation](#-documentation)
+
+## 🎯 Mission
+Renforcer la posture de sécurité des particuliers, associations et petites structures face aux menaces modernes : rançongiciels, hameçonnage, compromission de comptes, attaques de la chaîne d’approvisionnement.
+
+```mermaid
+flowchart LR
+    A[🔍 Veille] --> B[🛡️ Prévention]
+    B --> C[📡 Détection]
+    C --> D[🚨 Réponse]
+    D --> E[🔁 Retour d’expérience]
+    E --> A
+```
+
+## 🗺️ Doctrine
+1. **Prévenir** : MFA, mises à jour, sauvegardes 3-2-1, moindre privilège.
+2. **Détecter** : journaux, alertes, supervision.
+3. **Répondre** : plan d’incident, confinement, communication.
+4. **Apprendre** : retour d’expérience après chaque incident.
+
+Références publiques : ANSSI (guides), Cybermalveillance.gouv.fr, NIST CSF, MITRE ATT&CK (défense).
+
+## 📈 Feuille de route des versions
+| Version | Étape | Contenu |
+| --- | --- | --- |
+| v1.0.0 | Initiale | Fondations, doctrine, documentation |
+| v1.1.0 | Release | Guides de durcissement |
+| v1.2.0 | Candidate | Checklists de contrôle |
+| v1.3.0 | Alpha | Modèles de réponse à incident |
+| v1.4.0 | Beta | Exercices et scénarios d’entraînement |
+| v1.5.0 | Finale | Suite complète stabilisée |
+
+## 📚 Documentation
+- [Doctrine](docs/DOCTRINE.md) · [Durcissement](docs/DURCISSEMENT.md) · [Réponse à incident](docs/REPONSE-INCIDENT.md) · [Changelog](docs/CHANGELOG.md)
