@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.6.0] - 2026-12-30
+Visa de sécurité ANSSI et outils des armées (contexte public).
+
+
 ## [2.5.0] - 2026-12-30
 Logiciel Python `webera` publié dans GitHub Packages (GHCR).
 
