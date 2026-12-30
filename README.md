@@ -10,7 +10,7 @@
 
 ![WebERA](assets/banner.svg)
 
-[![Version](https://img.shields.io/badge/version-v2.5.0-111827?style=for-the-badge&logo=github)](docs/CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-v2.6.0-111827?style=for-the-badge&logo=github)](docs/CHANGELOG.md)
 [![CI](https://img.shields.io/github/actions/workflow/status/teremuhamblin/WebERA/ci.yml?style=for-the-badge&label=CI)](https://github.com/teremuhamblin/WebERA/actions)
 [![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)](LICENSE)
 
@@ -53,7 +53,7 @@ Références publiques : ANSSI (guides), Cybermalveillance.gouv.fr, NIST CSF, MI
 | v1.2.0 | Candidate | Checklists de contrôle |
 | v1.3.0 | Alpha | Modèles de réponse à incident |
 | v1.4.0 | Beta | Exercices et scénarios d’entraînement |
-| v2.5.0 | Finale | Suite complète stabilisée |
+| v2.6.0 | Finale | Suite complète stabilisée |
 
 ## 📚 Documentation
 - [Doctrine](docs/DOCTRINE.md) · [Durcissement](docs/DURCISSEMENT.md) · [Réponse à incident](docs/REPONSE-INCIDENT.md) · [Changelog](docs/CHANGELOG.md)
@@ -73,11 +73,11 @@ Références publiques : ANSSI (guides), Cybermalveillance.gouv.fr, NIST CSF, MI
 | v1.7.0 | Dependabot/CodeQL/secrets |
 | v1.8.0 | SBOM/signatures |
 | v1.9.0 | Menaces/ADR |
-| v2.5.0 | Conformité ANSSI/ISO/OWASP |
+| v2.6.0 | Conformité ANSSI/ISO/OWASP |
 
 ---
 
-## 📚 Documentation avancée v2.5.0
+## 📚 Documentation avancée v2.6.0
 
 - [Écosystème sécurité France](docs/ECOSYSTEME-SECURITE.md)
 - [Techniques de défense](docs/TECHNIQUES-DEFENSE.md)
@@ -101,19 +101,19 @@ Références publiques : ANSSI (guides), Cybermalveillance.gouv.fr, NIST CSF, MI
 
 ---
 
-## 🎖️ Contexte programmes de défense v2.5.0
+## 🎖️ Contexte programmes de défense v2.6.0
 
 [SCAF, MGCS, Scorpion, COMCYBER, SCCOA — contexte public](docs/PROGRAMMES-DEFENSE.md)
 
 ---
 
-## 🎖️ Écosystème Défense v2.5.0
+## 🎖️ Écosystème Défense v2.6.0
 
 [Dépôts défense liés](docs/ECOSYSTEME-DEFENSE.md)
 
 ---
 
-## 📦 Logiciel WebERA v2.5.0
+## 📦 Logiciel WebERA v2.6.0
 
 ```bash
 pip install webera
@@ -122,3 +122,9 @@ webera checklist
 ```
 
 Publié dans GitHub Packages (conteneur GHCR + distribution Python).
+
+---
+
+## 🏅 Visa de sécurité & outils des armées v2.6.0
+
+[ANSSI, CSPN, CESTI, DGA MI, Arcadia — contexte public](docs/VISA-SECURITE.md)
