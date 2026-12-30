@@ -1,0 +1,12 @@
+name: SBOM
+on: [push, pull_request]
+permissions: {contents: read}
+jobs:
+  sbom:
+    name: SBOM
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 -m json.tool sbom.cdx.json > /dev/null && echo "SBOM valide"
+      - uses: actions/upload-artifact@v4
+        with: {name: sbom, path: sbom.cdx.json}
