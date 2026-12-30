@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.2.0] - 2026-12-30
+Logo PNG/JPG et visuels SVG des types de défenses.
+
+
 ## [2.1.0] - 2026-12-30
 Documentation avancée : écosystème sécurité, techniques de défense, entraînement.
 

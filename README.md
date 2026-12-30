@@ -6,9 +6,11 @@
 
 **Projet de défense numérique inspiré de la rigueur des unités d’élite : discipline, doctrine, entraînement, résilience.**
 
+<img src="assets/logo.png" alt="Logo WebERA" width="180">
+
 ![WebERA](assets/banner.svg)
 
-[![Version](https://img.shields.io/badge/version-v2.1.0-111827?style=for-the-badge&logo=github)](docs/CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-v2.2.0-111827?style=for-the-badge&logo=github)](docs/CHANGELOG.md)
 [![CI](https://img.shields.io/github/actions/workflow/status/teremuhamblin/WebERA/ci.yml?style=for-the-badge&label=CI)](https://github.com/teremuhamblin/WebERA/actions)
 [![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)](LICENSE)
 
@@ -51,7 +53,7 @@ Références publiques : ANSSI (guides), Cybermalveillance.gouv.fr, NIST CSF, MI
 | v1.2.0 | Candidate | Checklists de contrôle |
 | v1.3.0 | Alpha | Modèles de réponse à incident |
 | v1.4.0 | Beta | Exercices et scénarios d’entraînement |
-| v2.1.0 | Finale | Suite complète stabilisée |
+| v2.2.0 | Finale | Suite complète stabilisée |
 
 ## 📚 Documentation
 - [Doctrine](docs/DOCTRINE.md) · [Durcissement](docs/DURCISSEMENT.md) · [Réponse à incident](docs/REPONSE-INCIDENT.md) · [Changelog](docs/CHANGELOG.md)
@@ -71,12 +73,28 @@ Références publiques : ANSSI (guides), Cybermalveillance.gouv.fr, NIST CSF, MI
 | v1.7.0 | Dependabot/CodeQL/secrets |
 | v1.8.0 | SBOM/signatures |
 | v1.9.0 | Menaces/ADR |
-| v2.1.0 | Conformité ANSSI/ISO/OWASP |
+| v2.2.0 | Conformité ANSSI/ISO/OWASP |
 
 ---
 
-## 📚 Documentation avancée v2.1.0
+## 📚 Documentation avancée v2.2.0
 
 - [Écosystème sécurité France](docs/ECOSYSTEME-SECURITE.md)
 - [Techniques de défense](docs/TECHNIQUES-DEFENSE.md)
 - [Entraînement](docs/ENTRAINEMENT.md)
+
+---
+
+## 🎨 Types de défenses
+
+![Prévention](assets/defense-prevention.svg)
+
+![Détection](assets/defense-detection.svg)
+
+![Réponse](assets/defense-reponse.svg)
+
+![Résilience](assets/defense-resilience.svg)
+
+![Identité](assets/defense-identite.svg)
+
+![Réseau](assets/defense-reseau.svg)
