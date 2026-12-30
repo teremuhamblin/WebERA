@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.5.0] - 2026-12-30
+Logiciel Python `webera` publié dans GitHub Packages (GHCR).
+
+
 ## [2.4.0] - 2026-12-30
 Écosystème Défense : 10 dépôts liés.
 
