@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.8.0] - 2026-12-30
+Dossier COMCYBER avec sous-dossiers LIO et LID.
+
+
 ## [2.7.0] - 2026-12-30
 Cadre juridique de la LIO et COMCYBER (contexte public).
 
