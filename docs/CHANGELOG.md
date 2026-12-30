@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.4.0] - 2026-12-30
+Écosystème Défense : 10 dépôts liés.
+
+
 ## [2.3.0] - 2026-12-30
 Contexte public des programmes de défense (SCAF, MGCS, Scorpion, COMCYBER, SCCOA).
 
