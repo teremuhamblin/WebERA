@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.9.0] - 2026-12-30
+Emplacement du logiciel Windows/Linux dans toute la documentation.
+
+
 ## [2.8.0] - 2026-12-30
 Dossier COMCYBER avec sous-dossiers LIO et LID.
 
