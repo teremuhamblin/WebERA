@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.3.0] - 2026-12-30
+Contexte public des programmes de défense (SCAF, MGCS, Scorpion, COMCYBER, SCCOA).
+
+
 ## [2.2.0] - 2026-12-30
 Logo PNG/JPG et visuels SVG des types de défenses.
 
