@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Organisation COMCYBER : LID, LIO, F2I">
+<title>COMCYBER — LID, LIO, F2I (contexte public)</title>
+<rect width="960" height="540" rx="24" fill="#0d1117"/>
+<text x="480" y="64" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#e6edf3">COMCYBER</text>
+<text x="480" y="98" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#8b949e">Commandement de la cyberdéfense — présentation publique et pédagogique</text>
+<rect x="330" y="122" width="300" height="64" rx="14" fill="#1f6feb"/>
+<text x="480" y="150" text-anchor="middle" font-family="Arial" font-size="19" font-weight="bold" fill="#ffffff">Doctrine et coordination</text>
+<text x="480" y="173" text-anchor="middle" font-family="Arial" font-size="14" fill="#dbeafe">prévenir · détecter · répondre</text>
+<path d="M480 186 V224 M180 224 H780 M180 224 V258 M480 224 V258 M780 224 V258" stroke="#58a6ff" stroke-width="3" fill="none"/>
+<g font-family="Arial, sans-serif" text-anchor="middle">
+<rect x="50" y="258" width="260" height="170" rx="16" fill="#123524" stroke="#3fb950" stroke-width="2"/>
+<text x="180" y="300" font-size="30" font-weight="bold" fill="#3fb950">LID</text>
+<text x="180" y="330" font-size="16" fill="#e6edf3">Lutte informatique défensive</text>
+<text x="180" y="358" font-size="14" fill="#8b949e">protection, détection,</text>
+<text x="180" y="380" font-size="14" fill="#8b949e">réponse à incident</text>
+<rect x="350" y="258" width="260" height="170" rx="16" fill="#2b2108" stroke="#d29922" stroke-width="2"/>
+<text x="480" y="300" font-size="30" font-weight="bold" fill="#d29922">LIO</text>
+<text x="480" y="330" font-size="16" fill="#e6edf3">Lutte informatique offensive</text>
+<text x="480" y="358" font-size="14" fill="#8b949e">contexte public uniquement,</text>
+<text x="480" y="380" font-size="14" fill="#8b949e">cadre juridique et doctrine</text>
+<rect x="650" y="258" width="260" height="170" rx="16" fill="#2a1538" stroke="#bc8cff" stroke-width="2"/>
+<text x="780" y="300" font-size="30" font-weight="bold" fill="#bc8cff">F2I</text>
+<text x="780" y="330" font-size="16" fill="#e6edf3">Influence et information</text>
+<text x="780" y="358" font-size="14" fill="#8b949e">contexte public uniquement,</text>
+<text x="780" y="380" font-size="14" fill="#8b949e">résilience informationnelle</text>
+</g>
+<text x="480" y="478" text-anchor="middle" font-family="Arial" font-size="15" fill="#8b949e">WebERA v3.1.0 — contenu défensif et pédagogique, sources publiques uniquement</text>
+</svg>
