@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="LIO, contexte public">
+<title>LIO — contexte public uniquement</title>
+<rect width="960" height="540" rx="24" fill="#0d1117"/>
+<text x="480" y="66" text-anchor="middle" font-family="Arial" font-size="34" font-weight="bold" fill="#d29922">LIO — Lutte informatique offensive</text>
+<text x="480" y="102" text-anchor="middle" font-family="Arial" font-size="17" fill="#8b949e">Présentation publique : doctrine, cadre juridique, contrôle — aucune technique</text>
+<g font-family="Arial" text-anchor="middle">
+<rect x="40" y="190" width="200" height="150" rx="16" fill="#2b2108" stroke="#d29922" stroke-width="2"/><text x="140" y="248" font-size="23" font-weight="bold" fill="#e6edf3">Doctrine</text><text x="140" y="286" font-size="15" fill="#8b949e">publications officielles</text><text x="140" y="310" font-size="15" fill="#8b949e">stratégie nationale</text>
+<rect x="270" y="190" width="200" height="150" rx="16" fill="#2b2108" stroke="#d29922" stroke-width="2"/><text x="370" y="248" font-size="23" font-weight="bold" fill="#e6edf3">Cadre juridique</text><text x="370" y="286" font-size="15" fill="#8b949e">droit national</text><text x="370" y="310" font-size="15" fill="#8b949e">droit international</text>
+<rect x="500" y="190" width="200" height="150" rx="16" fill="#2b2108" stroke="#d29922" stroke-width="2"/><text x="600" y="248" font-size="23" font-weight="bold" fill="#e6edf3">Contrôle</text><text x="600" y="286" font-size="15" fill="#8b949e">chaîne de décision</text><text x="600" y="310" font-size="15" fill="#8b949e">responsabilité étatique</text>
+<rect x="730" y="190" width="190" height="150" rx="16" fill="#2b2108" stroke="#d29922" stroke-width="2"/><text x="825" y="248" font-size="23" font-weight="bold" fill="#e6edf3">Défense</text><text x="825" y="286" font-size="15" fill="#8b949e">comprendre pour</text><text x="825" y="310" font-size="15" fill="#8b949e">mieux se protéger</text>
+</g>
+<text x="480" y="430" text-anchor="middle" font-family="Arial" font-size="16" fill="#8b949e">WebERA v3.1.0 — contexte public uniquement, aucune technique offensive</text>
+</svg>
