@@ -1,28 +1,23 @@
 # Changelog
 
-## [3.0.0] - 2027-01-01 — Stable
+## [3.1.0] - 2027-01-01 — COMCYBER LID, LIO, F2I
 
 ### Ajouté
-- Version majeure stable finalisant la Release Candidate v2.9.5.
-- Notes de version v3.0.0 et parcours de publication complet : PR, milestone, issue checklist, Project, Wiki, Discussions.
+- Documentation complète COMCYBER : LID, LIO et nouveau dossier `COMCYBER/F2I`.
+- Schémas SVG intégrés et affichés : `COMCYBER/assets/comcyber-organisation.svg`, `COMCYBER/LID/assets/lid-cycle-defensif.svg`, `COMCYBER/LIO/assets/lio-contexte-public.svg`, `COMCYBER/F2I/assets/f2i-resilience-informationnelle.svg`.
 
 ### Modifié
-- Version du package, du site et de la documentation portée à **3.0.0** (Latest stable).
-- Badge README et références publiques harmonisés en version stable.
+- Version du package, du README, du site et du Wiki portée à **3.1.0**.
 
-### Corrigé
-- Cohérence finale des versions entre package, README, site et changelog.
+> Contenu public, défensif et pédagogique uniquement. LIO et F2I en contexte public seulement, aucune technique offensive ou d’influence.
 
-> Contenu strictement défensif et pédagogique, sources publiques uniquement.
+## [3.0.0] - 2027-01-01 — Stable
+
+Version majeure stable finalisant la Release Candidate v2.9.5.
 
 ## [2.9.5] - 2027-01-01 — Release Candidate
 
-### Ajouté
-- Guide de Release Candidate et critères de sortie vers la v3.0.0 Stable.
-- Checklist de publication traçable (issue, milestone, Project, Wiki, Discussions).
-
-### Modifié
-- Version portée à **2.9.5** (pre-release).
+Guide RC et critères de sortie vers la v3.0.0 Stable.
 
 ## [2.9.0] - 2026-12-31
 
@@ -48,41 +43,9 @@ Logiciel Python `webera` publié dans GitHub Packages (GHCR).
 
 Écosystème Défense : 10 dépôts liés.
 
-## [2.3.0] - 2026-12-30
-
-Contexte public des programmes de défense.
-
-## [2.2.0] - 2026-12-30
-
-Logo et visuels des types de défenses.
-
-## [2.1.0] - 2026-12-30
-
-Documentation avancée.
-
 ## [2.0.0] - 2026-12-30
 
 Conformité ANSSI/ISO 27001/OWASP ASVS.
-
-## [1.9.0]
-
-Modèle de menaces, ADR.
-
-## [1.8.0]
-
-SBOM, builds signés.
-
-## [1.7.0]
-
-Dependabot, CodeQL, secrets.
-
-## [1.6.0]
-
-Gouvernance, main protégée.
-
-## [1.5.0] - 2026-12-30 — Finale
-
-Suite complète stabilisée.
 
 ## [1.0.0] - Initiale
 
