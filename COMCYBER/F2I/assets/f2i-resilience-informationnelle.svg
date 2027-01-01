@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="F2I, résilience informationnelle">
+<title>F2I — résilience informationnelle (contexte public)</title>
+<rect width="960" height="540" rx="24" fill="#0d1117"/>
+<text x="480" y="66" text-anchor="middle" font-family="Arial" font-size="34" font-weight="bold" fill="#bc8cff">F2I — Influence et information</text>
+<text x="480" y="102" text-anchor="middle" font-family="Arial" font-size="17" fill="#8b949e">Résilience informationnelle — contexte public uniquement</text>
+<g font-family="Arial" text-anchor="middle">
+<rect x="40" y="190" width="200" height="150" rx="16" fill="#2a1538" stroke="#bc8cff" stroke-width="2"/><text x="140" y="248" font-size="23" font-weight="bold" fill="#e6edf3">Observer</text><text x="140" y="286" font-size="15" fill="#8b949e">sources ouvertes</text><text x="140" y="310" font-size="15" fill="#8b949e">signaux publics</text>
+<rect x="270" y="190" width="200" height="150" rx="16" fill="#2a1538" stroke="#bc8cff" stroke-width="2"/><text x="370" y="248" font-size="23" font-weight="bold" fill="#e6edf3">Vérifier</text><text x="370" y="286" font-size="15" fill="#8b949e">recoupement</text><text x="370" y="310" font-size="15" fill="#8b949e">esprit critique</text>
+<rect x="500" y="190" width="200" height="150" rx="16" fill="#2a1538" stroke="#bc8cff" stroke-width="2"/><text x="600" y="248" font-size="23" font-weight="bold" fill="#e6edf3">Protéger</text><text x="600" y="286" font-size="15" fill="#8b949e">sensibilisation</text><text x="600" y="310" font-size="15" fill="#8b949e">hygiène numérique</text>
+<rect x="730" y="190" width="190" height="150" rx="16" fill="#2a1538" stroke="#bc8cff" stroke-width="2"/><text x="825" y="248" font-size="23" font-weight="bold" fill="#e6edf3">Répondre</text><text x="825" y="286" font-size="15" fill="#8b949e">communication</text><text x="825" y="310" font-size="15" fill="#8b949e">transparente</text>
+</g>
+<text x="480" y="430" text-anchor="middle" font-family="Arial" font-size="16" fill="#8b949e">WebERA v3.1.0 — contexte public uniquement, aucune technique d’influence</text>
+</svg>
