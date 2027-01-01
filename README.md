@@ -10,13 +10,13 @@
 
 ![WebERA](assets/banner.svg)
 
-[![Version](https://img.shields.io/badge/version-v2.9.5_RC-orange?style=for-the-badge&logo=github)](docs/CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-v3.0.0--stable-brightgreen?style=for-the-badge&logo=github)](docs/CHANGELOG.md)
 [![CI](https://img.shields.io/github/actions/workflow/status/teremuhamblin/WebERA/ci.yml?style=for-the-badge&label=CI)](https://github.com/teremuhamblin/WebERA/actions)
 [![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)](LICENSE)
 
 </div>
 
-> [!NOTE] > **v2.9.5 Release Candidate** — version de validation préparant la **v3.0.0 Stable**. Voir [le guide RC](docs/RELEASE-CANDIDATE.md) et [le changelog](docs/CHANGELOG.md).  > [!IMPORTANT]
+> [!NOTE] > **v3.0.0 Stable** — version de validation préparant la **v3.0.0 Stable**. Voir [le guide RC](docs/RELEASE-CANDIDATE.md) et [le changelog](docs/CHANGELOG.md).  > [!IMPORTANT]
 > WebERA est un projet **défensif et pédagogique** : protection des systèmes, détection, réponse à incident et sensibilisation. Aucun outil offensif, aucune technique d’intrusion.
 
 ## 🧭 Sommaire

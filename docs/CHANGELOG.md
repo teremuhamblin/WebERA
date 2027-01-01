@@ -1,27 +1,32 @@
 # Changelog
 
+## [3.0.0] - 2027-01-01 — Stable
+
+### Ajouté
+- Version majeure stable finalisant la Release Candidate v2.9.5.
+- Notes de version v3.0.0 et parcours de publication complet : PR, milestone, issue checklist, Project, Wiki, Discussions.
+
+### Modifié
+- Version du package, du site et de la documentation portée à **3.0.0** (Latest stable).
+- Badge README et références publiques harmonisés en version stable.
+
+### Corrigé
+- Cohérence finale des versions entre package, README, site et changelog.
+
+> Contenu strictement défensif et pédagogique, sources publiques uniquement.
+
 ## [2.9.5] - 2027-01-01 — Release Candidate
 
 ### Ajouté
-- Guide de Release Candidate et critères de sortie vers la v3.0.0 Stable : revue défensive, traçabilité, accessibilité documentaire et vérification des workflows.
+- Guide de Release Candidate et critères de sortie vers la v3.0.0 Stable.
 - Checklist de publication traçable (issue, milestone, Project, Wiki, Discussions).
 
 ### Modifié
-- Version du package, du site et de la documentation portée à **2.9.5** (pre-release).
-- Harmonisation des références publiques de version et des liens de release.
-
-### Corrigé
-- Cohérence des versions entre `pyproject.toml`, `src/webera/__init__.py`, README et site.
-
-> Contenu strictement défensif et pédagogique, sources publiques uniquement.
+- Version portée à **2.9.5** (pre-release).
 
 ## [2.9.0] - 2026-12-31
 
 Version de consolidation avant la Release Candidate.
-
-## [Non publié]
-
-- Améliorations continues de la documentation.
 
 ## [2.8.0] - 2026-12-30
 
@@ -45,15 +50,15 @@ Logiciel Python `webera` publié dans GitHub Packages (GHCR).
 
 ## [2.3.0] - 2026-12-30
 
-Contexte public des programmes de défense (SCAF, MGCS, Scorpion, COMCYBER, SCCOA).
+Contexte public des programmes de défense.
 
 ## [2.2.0] - 2026-12-30
 
-Logo PNG/JPG et visuels SVG des types de défenses.
+Logo et visuels des types de défenses.
 
 ## [2.1.0] - 2026-12-30
 
-Documentation avancée : écosystème sécurité, techniques de défense, entraînement.
+Documentation avancée.
 
 ## [2.0.0] - 2026-12-30
 
@@ -79,28 +84,6 @@ Gouvernance, main protégée.
 
 Suite complète stabilisée.
 
-## [1.4.0] - Beta
-
-Exercices et scénarios.
-
-## [1.3.0] - Alpha
-
-Modèles de réponse à incident.
-
-## [1.2.0] - Candidate
-
-Checklists.
-
-## [1.1.0] - Release
-
-Guides de durcissement.
-
 ## [1.0.0] - Initiale
 
 Fondations et doctrine.
-
-
-
-
-
-
