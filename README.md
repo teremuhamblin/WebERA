@@ -50,7 +50,10 @@ Références publiques : ANSSI (guides), Cybermalveillance.gouv.fr, NIST CSF, MI
 | --- | --- | --- |
 | v1.0.0 | Initiale | Fondations, doctrine, documentation |
 | v1.1.0 | Release | Guides de durcissement |
-
+| v1.2.0 | Candidate | Checklists de contrôle |
+| v1.3.0 | Alpha | Modèles de réponse à incident |
+| v1.4.0 | Beta | Exercices et scénarios d’entraînement |
+| v2.9.0 | Finale | Suite complète stabilisée |
 
 ## 🎖️ COMCYBER — LID, LIO, F2I (v3.1.0)
 
@@ -63,10 +66,6 @@ Documentation complète, publique, défensive et pédagogique. LIO et F2I en con
 - 🧭 [F2I — résilience informationnelle](COMCYBER/F2I/README.md) · ![F2I, résilience informationnelle](COMCYBER/F2I/assets/f2i-resilience-informationnelle.svg)
 
 Vue d’ensemble : [COMCYBER/README.md](COMCYBER/README.md)
-| v1.2.0 | Candidate | Checklists de contrôle |
-| v1.3.0 | Alpha | Modèles de réponse à incident |
-| v1.4.0 | Beta | Exercices et scénarios d’entraînement |
-| v2.9.0 | Finale | Suite complète stabilisée |
 
 ## 📚 Documentation
 - [Doctrine](docs/DOCTRINE.md) · [Durcissement](docs/DURCISSEMENT.md) · [Réponse à incident](docs/REPONSE-INCIDENT.md) · [Changelog](docs/CHANGELOG.md)
