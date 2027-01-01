@@ -1,22 +1,44 @@
-# 🛡️ LID — Lutte Informatique Défensive
+# 🛡️ LID — Lutte informatique défensive
 
-Protéger les systèmes des armées : **anticiper, détecter, réagir**, posture permanente 24/7, COMCYBER en coordination avec l’ANSSI.
+> Documentation **publique, défensive et pédagogique** (WebERA v3.1.0), dans le cadre du [COMCYBER](../README.md).
 
-| Mission | Rôle |
-|---|---|
-| Anticiper | ANSSI + renseignement + COMCYBER |
-| Détecter | COMCYBER et ses unités |
-| Réagir | Opération de LID, liaison ANSSI |
+![Cycle défensif LID](assets/lid-cycle-defensif.svg)
 
-Liens : [Techniques de défense](../../docs/TECHNIQUES-DEFENSE.md) · [Durcissement](../../docs/DURCISSEMENT.md) · [Réponse à incident](../../docs/REPONSE-INCIDENT.md) · [../LIO](../LIO/README.md)
+## Mission
 
+Protéger les systèmes et réseaux : **anticiper, détecter, réagir**, en posture permanente, en coordination avec l’ANSSI et les acteurs de la cyberdéfense.
 
----
+| Étape | Objectif | Exemples pédagogiques |
+|---|---|---|
+| **1. Prévenir** | Réduire la surface d’attaque | durcissement, correctifs, hygiène numérique, moindre privilège |
+| **2. Détecter** | Repérer tôt les signaux faibles | supervision, journaux, alertes qualifiées |
+| **3. Répondre** | Limiter l’impact | confinement, remédiation, communication |
+| **4. Apprendre** | Améliorer en continu | retour d’expérience, exercices, mise à jour des guides |
 
-## 💾 Où se trouve le logiciel WebERA
+## Principes de défense
 
-| Plateforme | Emplacement |
-|---|---|
-| 🪟 Windows | Package GHCR + artefacts Releases : https://github.com/teremuhamblin/WebERA/releases |
-| 🐧 Linux | `docker pull ghcr.io/teremuhamblin/webera:latest` · https://github.com/teremuhamblin/WebERA/pkgs/container/webera |
-| 🐍 Python | `pip install webera` (source dans `src/webera/`) |
+- **Défense en profondeur** : plusieurs barrières complémentaires, aucune mesure unique ne suffit.
+- **Moindre privilège** : chaque compte et service n’a que les droits nécessaires.
+- **Journalisation** : tracer pour détecter, comprendre et prouver.
+- **Sauvegardes testées** : restaurer est aussi important que sauvegarder.
+- **Sensibilisation** : l’humain est la première ligne de défense.
+
+## Réponse à incident (vue pédagogique)
+
+1. **Qualifier** l’alerte et son périmètre.
+2. **Confiner** pour stopper la propagation.
+3. **Éradiquer** la cause et **remédier**.
+4. **Restaurer** les services en confiance.
+5. **Capitaliser** : retour d’expérience et durcissement.
+
+## Documents liés
+
+- [COMCYBER — vue d’ensemble](../README.md)
+- [Techniques de défense](../../docs/TECHNIQUES-DEFENSE.md)
+- [Durcissement](../../docs/DURCISSEMENT.md)
+- [Réponse à incident](../../docs/REPONSE-INCIDENT.md)
+- [LIO — contexte public](../LIO/README.md) · [F2I — résilience informationnelle](../F2I/README.md)
+
+## Schéma
+
+- Fichier source : [`assets/lid-cycle-defensif.svg`](assets/lid-cycle-defensif.svg)

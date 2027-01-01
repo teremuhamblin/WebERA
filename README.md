@@ -10,13 +10,13 @@
 
 ![WebERA](assets/banner.svg)
 
-[![Version](https://img.shields.io/badge/version-v3.0.0--stable-brightgreen?style=for-the-badge&logo=github)](docs/CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-v3.1.0--stable-brightgreen?style=for-the-badge&logo=github)](docs/CHANGELOG.md)
 [![CI](https://img.shields.io/github/actions/workflow/status/teremuhamblin/WebERA/ci.yml?style=for-the-badge&label=CI)](https://github.com/teremuhamblin/WebERA/actions)
 [![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)](LICENSE)
 
 </div>
 
-> [!NOTE] > **v3.0.0 Stable** — version de validation préparant la **v3.0.0 Stable**. Voir [le guide RC](docs/RELEASE-CANDIDATE.md) et [le changelog](docs/CHANGELOG.md).  > [!IMPORTANT]
+> [!NOTE] > **v3.1.0 COMCYBER — LID, LIO, F2I** — documentation complète et schémas SVG, après la **v3.0.0 Stable**. Voir [le guide RC](docs/RELEASE-CANDIDATE.md) et [le changelog](docs/CHANGELOG.md).  > [!IMPORTANT]
 > WebERA est un projet **défensif et pédagogique** : protection des systèmes, détection, réponse à incident et sensibilisation. Aucun outil offensif, aucune technique d’intrusion.
 
 ## 🧭 Sommaire
@@ -50,6 +50,19 @@ Références publiques : ANSSI (guides), Cybermalveillance.gouv.fr, NIST CSF, MI
 | --- | --- | --- |
 | v1.0.0 | Initiale | Fondations, doctrine, documentation |
 | v1.1.0 | Release | Guides de durcissement |
+
+
+## 🎖️ COMCYBER — LID, LIO, F2I (v3.1.0)
+
+Documentation complète, publique, défensive et pédagogique. LIO et F2I en contexte public uniquement.
+
+![Organisation COMCYBER : LID, LIO, F2I](COMCYBER/assets/comcyber-organisation.svg)
+
+- 🛡️ [LID — Lutte informatique défensive](COMCYBER/LID/README.md) · ![Cycle défensif LID](COMCYBER/LID/assets/lid-cycle-defensif.svg)
+- ⚖️ [LIO — contexte public](COMCYBER/LIO/README.md) · ![LIO, contexte public](COMCYBER/LIO/assets/lio-contexte-public.svg)
+- 🧭 [F2I — résilience informationnelle](COMCYBER/F2I/README.md) · ![F2I, résilience informationnelle](COMCYBER/F2I/assets/f2i-resilience-informationnelle.svg)
+
+Vue d’ensemble : [COMCYBER/README.md](COMCYBER/README.md)
 | v1.2.0 | Candidate | Checklists de contrôle |
 | v1.3.0 | Alpha | Modèles de réponse à incident |
 | v1.4.0 | Beta | Exercices et scénarios d’entraînement |
